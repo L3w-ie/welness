@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Tembolewis</string>
+
+    <string name="healthy_Recipes_string">1.Fruit Salad\nA mix of fresh fruits like bananas, apples,and oranges.\n\n
+    2.Grilled Chicken\nLow -fat grilled chicken served with vegetables.\n\n
+    3.Vegetable stir fry\nCarrots, broccoli,and peppers cooked lightly.\n\n
+    4.Oatmeal Breakfast\nRich in protein and easy to prepare.\n\n7. Smoothie Bowl\nBlended fruits with yoghurt and nuts.\n\n
+    8. Brown Rice and Beans\nHealthy and full of fibre.\n\n9. Baked Fish\nFish baked with lemon and spices.\n\n
+    10. Greek yoghurt with Honey\nGood for digestion and very nutritious
+    </string>
+
+    <string name="nutrition">
+        Nutrition Tips\n\
+        n1. Eat a Balanced Diet\n
+        Include carbohydrates, proteins, and healthy fats in every meal.\n\n
+        2.Stay Hydrated\nDrink plenty of water throughout the day to support body functions.\n\n
+        3.Eat More fruits and Vegetables\nThey are rich in vitamins, minerals, and fiber.\n\n
+        4.Choose whole Grains\nOpt for brown rice, oats, and whole meat instead of refined grains.\n\n
+        5.Limit sugar Intake\nReduce consumption of sugar drinks and snacks.\n\n
+        6.Include protein in Meals\nEat foods like eggs, beans, fish, and lean meat.\n\n
+        7.Reduce Salt intake\nToo much salt can increase the risk of high pressure.\n\n
+        8.Eat healthy Fats\nChoose sources like avocados, nuts, and olive oil.\n\n
+        9.Don't Skin Breakfast\nStart your day with a healthy meal for energy and focus.\n\n
+    </string>
+</resources>
